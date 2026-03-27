@@ -1,0 +1,10 @@
+{
+  "auth": {
+    "login": "Login",
+    "profile": "Profile"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "workspace": "Workspace"
+  }
+}

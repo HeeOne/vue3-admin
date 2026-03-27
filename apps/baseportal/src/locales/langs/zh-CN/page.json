@@ -1,0 +1,10 @@
+{
+  "auth": {
+    "login": "登录",
+    "profile": "个人中心"
+  },
+  "dashboard": {
+    "title": "概览",
+    "workspace": "工作台"
+  }
+}

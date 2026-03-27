@@ -5,6 +5,10 @@
       "path": "apps/backend-mock"
     },
     {
+      "name": "@zhimi/baseportal",
+      "path": "apps/baseportal"
+    },
+    {
       "name": "@vben/web-antd",
       "path": "apps/web-antd"
     },
@@ -167,6 +171,10 @@
     {
       "name": "@vben/utils",
       "path": "packages/utils"
+    },
+    {
+      "name": "@zhimi/utils",
+      "path": "packages/zhimi-utils"
     },
     {
       "name": "@vben/playground",

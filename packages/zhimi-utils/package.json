@@ -1,0 +1,11 @@
+{
+  "name": "@zhimi/utils",
+  "version": "5.7.0",
+  "description": "Browser-side utility functions for the company.",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  }
+}
