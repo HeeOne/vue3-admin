@@ -9,6 +9,10 @@
       "path": "apps/baseportal"
     },
     {
+      "name": "@zhimi/srm-portal",
+      "path": "apps/srm-portal"
+    },
+    {
       "name": "@vben/web-antd",
       "path": "apps/web-antd"
     },
